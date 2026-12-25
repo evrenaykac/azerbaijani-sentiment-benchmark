@@ -30,8 +30,10 @@ the restrictions under which the authors work:
    files from which it can be reconstructed;
 3. no attempt is made to identify or contact the writers of the comments.
 
-After the agreement is signed you receive a file that maps each `uid` of
-`data/corpus_index.csv.gz` to its text.
+The agreement template is [`data_use_agreement.md`](data_use_agreement.md).
+Requests are answered within ten working days. After the agreement is signed
+you receive a file that maps each `uid` of `data/corpus_index.csv.gz` to its
+text.
 
 ## Route 2: regeneration from your own copy
 
